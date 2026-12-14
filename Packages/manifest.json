@@ -1,6 +1,5 @@
 {
   "dependencies": {
-    "cn.tuanjie.codely.bridge": "1.0.96",
     "com.messagepack-csharp.unity": "file:com.messagepack-csharp.unity",
     "com.unity.feature.development": "1.0.1",
     "com.unity.textmeshpro": "3.0.9",
