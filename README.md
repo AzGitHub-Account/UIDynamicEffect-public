@@ -5,7 +5,7 @@
 > 开发期的编辑器本地缓存（`Library/`、`Temp/`、`Logs/`、`UserSettings/`）、工具链私有配置与协作/版本控制面板插件均未纳入。
 >
 > - 引擎版本：团结引擎 **1.11.2**（Tuanjie `2022.3.62t19`），用团结引擎 Hub 添加本目录打开即可；首次打开会自动解析依赖并重建 `Library/`。
-> - 核心依赖：`com.unity.ugui`、`com.unity.textmeshpro`、`com.messagepack-csharp.unity`（从 GitHub 拉取）、`com.unity.feature.development`。
+> - 核心依赖：`com.unity.ugui`、`com.unity.textmeshpro`、`com.messagepack-csharp.unity`（4.1.1 源码已内置于 `Packages/com.messagepack-csharp.unity`，导入与构建均不需联网拉取）、`com.unity.feature.development`。
 > - 已移除：`com.unity.collab-proxy`（协作面板）、`com.unity.visualscripting`（项目零引用）。
 > - `ProjectSettings/` 使用引擎默认的编辑器偏好，不含任何个人环境配置（Cache Server、协作账号、云端项目 ID 等均已清空）。
 >

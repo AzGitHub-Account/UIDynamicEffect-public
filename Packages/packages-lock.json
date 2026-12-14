@@ -1,15 +1,31 @@
 {
   "dependencies": {
-    "com.messagepack-csharp.unity": {
-      "version": "https://github.com/Cysharp/MessagePack-CSharp.git?path=src/MessagePack.Unity#v4.1.1",
+    "cn.tuanjie.codely.bridge": {
+      "version": "1.0.96",
       "depth": 0,
-      "source": "git",
+      "source": "registry",
+      "dependencies": {
+        "com.unity.ext.nunit": "1.0.6",
+        "com.unity.ugui": "1.0.0"
+      },
+      "url": "https://packages.tuanjie.cn"
+    },
+    "com.messagepack-csharp.unity": {
+      "version": "file:com.messagepack-csharp.unity",
+      "depth": 0,
+      "source": "embedded",
+      "dependencies": {}
+    },
+    "com.unity.editorcoroutines": {
+      "version": "1.0.0",
+      "depth": 1,
+      "source": "registry",
       "dependencies": {},
-      "hash": "5d2feb557c42f0634e1c0485d6e350325c353b30"
+      "url": "https://packages.tuanjie.cn"
     },
     "com.unity.ext.nunit": {
       "version": "1.0.6",
-      "depth": 2,
+      "depth": 1,
       "source": "registry",
       "dependencies": {},
       "url": "https://packages.tuanjie.cn"
@@ -56,6 +72,13 @@
     "com.unity.performance.profile-analyzer": {
       "version": "1.2.3",
       "depth": 1,
+      "source": "registry",
+      "dependencies": {},
+      "url": "https://packages.tuanjie.cn"
+    },
+    "com.unity.settings-manager": {
+      "version": "2.1.0",
+      "depth": 2,
       "source": "registry",
       "dependencies": {},
       "url": "https://packages.tuanjie.cn"
