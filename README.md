@@ -5,8 +5,10 @@
 > 开发期的编辑器本地缓存（`Library/`、`Temp/`、`Logs/`、`UserSettings/`）、工具链私有配置与协作/版本控制面板插件均未纳入。
 >
 > - 引擎版本：团结引擎 **1.11.2**（Tuanjie `2022.3.62t19`），用团结引擎 Hub 添加本目录打开即可；首次打开会自动解析依赖并重建 `Library/`。
-> - 核心依赖：`com.unity.ugui`、`com.unity.textmeshpro`、`com.messagepack-csharp.unity`（4.1.1 源码已内置于 `Packages/com.messagepack-csharp.unity`，导入与构建均不需联网拉取）、`com.unity.feature.development`。
-> - 已移除：`com.unity.collab-proxy`（协作面板）、`com.unity.visualscripting`（项目零引用）。
+> - 核心依赖：`com.unity.ugui`、`com.unity.textmeshpro`（含 `Examples & Extras` 示例）、`com.messagepack-csharp.unity`（4.1.1 源码已内置于 `Packages/com.messagepack-csharp.unity`，导入与构建均不需联网拉取）。
+> - 编辑器集成：`com.unity.ide.visualstudio`（IDE 集成，按需再自行添加 Rider / VS Code 集成）。
+> - Unity 模块依赖：仅保留 `com.unity.modules.ui`、`uielements`、`imgui`、`audio`、`physics`、`unitywebrequest`；其余默认模块已从 `manifest.json` 移除，需要时可在 Package Manager 中自行加回。
+> - 已移除：`com.unity.collab-proxy`（协作面板）、`com.unity.visualscripting`（项目零引用）、`com.unity.feature.development`（开发功能集，改为按需单装 IDE 集成）。
 > - `ProjectSettings/` 使用引擎默认的编辑器偏好，不含任何个人环境配置（Cache Server、协作账号、云端项目 ID 等均已清空）。
 >
 > 下文为项目本身的架构与实现说明。
