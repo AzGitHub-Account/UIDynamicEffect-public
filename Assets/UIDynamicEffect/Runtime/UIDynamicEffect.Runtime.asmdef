@@ -1,0 +1,18 @@
+{
+    "name": "UIDynamicEffect.Runtime",
+    "rootNamespace": "",
+    "references": [
+        "GUID:1fab7e26a9aaa064ca893ea1834b4fa1",
+        "GUID:6055be8ebefd69e48b49212b09b47b2f",
+        "GUID:8e1dfcd3757f8114fbccb5c8b6620237"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

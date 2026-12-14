@@ -1,0 +1,29 @@
+import hilog from '@ohos.hilog';
+
+export class LogBridge {
+  public static ForwardLog(level: string, logString: string): void {
+    switch (level) {
+      case "D":
+        hilog.debug(0x0000, 'GameLog', '%{public}s', logString);
+        break;
+      case "I":
+        hilog.debug(0x0000, 'GameLog', '%{public}s', logString);
+        break;
+      case "W":
+        hilog.debug(0x0000, 'GameLog', '%{public}s', logString);
+        break;
+      case "E":
+        hilog.debug(0x0000, 'GameLog', '%{public}s', logString);
+        break;
+      default:
+        hilog.debug(0x0000, 'GameLog', '%{public}s', logString);
+        break;
+    }
+  }
+}
+
+export function RegisterLogBridge(): Record<string, Object> {
+  let register: Record<string, Object> = {};
+  register["LogBridge"] = new LogBridge();
+  return register;
+}
